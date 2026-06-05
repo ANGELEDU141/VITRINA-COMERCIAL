@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPEIS - Directorio Comercial</title>
+  <style>
+    :root {
+      --background: #f4fbfa;
+      --surface: #ffffff;
+      --text: #202844;
+      --muted: #68738b;
+      --border: #d4dcef;
+      --primary: #5dbec0;
+      --radius-xl: 1.55rem;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { 
+      font-family: Aptos, sans-serif; 
+      color: var(--text); 
+      background: var(--background);
+    }
+    #root { min-height: 100vh; padding: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 16px; margin-bottom: 12px; cursor: pointer; }
+    .card:hover { border-color: var(--primary); }
+    h1 { font-weight: 800; margin-bottom: 20px; }
+    .cat { font-size: 12px; color: var(--muted); text-transform: uppercase; }
+    .name { font-weight: 700; margin: 4px 0; }
+    .sum { font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <h1>Directorio IPEIS</h1>
+    <div class="card">
+      <div class="cat">Empresas</div>
+      <div class="name">Andinova Consultores</div>
+      <div class="sum">Asesoría contable y tributaria</div>
+    </div>
+    <div class="card">
+      <div class="cat">Restaurantes</div>
+      <div class="name">Sabor Wanka</div>
+      <div class="sum">Cocina regional</div>
+    </div>
+  </div>
+</body>
+</html>

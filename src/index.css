@@ -1,27 +1,31 @@
 :root {
   --background: #f4fbfa;
-  --surface: #ffffff;
+  --surface: #fff;
   --surface-soft: #eefafa;
   --text: #3f4862;
   --text-strong: #202844;
   --muted: #68738b;
-  --border: rgba(75, 92, 165, 0.15);
-  --border-strong: rgba(75, 92, 165, 0.28);
+  --border: rgb(75 92 165 / 15%);
+  --border-strong: rgb(75 92 165 / 28%);
   --primary: #5dbec0;
   --primary-dark: #4b5ca5;
   --warning-surface: #fff8e9;
   --radius-md: 0.95rem;
   --radius-lg: 1.25rem;
   --radius-xl: 1.55rem;
-  --shadow-soft: 0 1.25rem 3rem rgba(35, 49, 83, 0.09);
-  --display: Avenir Next, Trebuchet MS, Verdana, sans-serif;
-  --body: Aptos, Trebuchet MS, Verdana, sans-serif;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --shadow-soft: 0 1.25rem 3rem rgb(35 49 83 / 9%);
+  --display: avenir next, trebuchet ms, verdana, sans-serif;
+  --body: aptos, trebuchet ms, verdana, sans-serif;
 
   color: var(--text);
   background: var(--background);
   font-family: var(--body);
   font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  text-rendering: optimizelegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

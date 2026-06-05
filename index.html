@@ -1,13 +1,40 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vitrina-comercial</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPEIS - Directorio Comercial</title>
+  <style>
+    :root {
+      --background: #f4fbfa;
+      --surface: #ffffff;
+      --surface-soft: #eefafa;
+      --text: #3f4862;
+      --text-strong: #202844;
+      --muted: #68738b;
+      --border: rgba(75, 92, 165, 0.15);
+      --primary: #5dbec0;
+      --primary-dark: #4b5ca5;
+      --radius-md: 0.95rem;
+      --radius-lg: 1.25rem;
+      --radius-xl: 1.55rem;
+      --shadow-soft: 0 1.25rem 3rem rgba(35, 49, 83, 0.09);
+      --display: Avenir Next, Trebuchet MS, Verdana, sans-serif;
+      --body: Aptos, Trebuchet MS, Verdana, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { 
+      font-family: var(--body); 
+      color: var(--text); 
+      background: var(--background);
+      min-width: 320px;
+    }
+    #root { min-height: 100svh; display: flex; flex-direction: column; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
 </html>
